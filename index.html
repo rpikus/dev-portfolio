@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+	<link rel="stylesheet" href="style.css" />
+	<title>Rachel P | Dev Portfolio</title>
+  <meta name="description" content="Web Development Portfolio Site for Rachel Pikus: Marketer by trade. Developer by curiosity.">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -40%" tabindex="0" id="top">
+	<nav id="mainNav" class="navbar navbar-expand-lg sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#top"><img src="/assets/rachel-p-logo.svg" alt="Rachel Pikus logo"/></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3" >
+        <li class="nav-item">
+          <a class="nav-link text-white active" aria-current="page" href="#top">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#projects">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+	<main>
+
+		<header class="hero-header">
+			<div class="header-wrap">
+				<div class="hello-wrap">
+					<h1>Hi, I'm Rachel P</h1>
+					<p class="subbrow">Marketer by trade. Developer by curiosity. </p>
+				</div>
+				<div class="welcome-btns">
+          <a class="button-link" href="#contact">Get in touch</a>
+          <a class="button-link" href="#projects">Check out my work</a>
+        </div>
+			</div>
+		</header>
+
+		<section class="section-wrap" id="about">
+			<div class="sec-header">
+							<div class="divider"><h2>About Me</h2></div>
+							<p class="subbrow">Skills & Work Experience </p>
+			</div>
+	
+			<div class="about-desc"><p>My career is in digital marketing and communications, and I'm passionate about learning web development to complement that work. I enjoy being able to understand a project from start to finish: the strategy, the messaging, and the technology that brings it to life.</p></div>
+			<ul class="skills">
+				<li class="skill"><h3 class="skill-name">HTML</h3><p class="skill-detail">15+ Years</p></li>
+				<li class="skill"><h3 class="skill-name">CSS</h3><p class="skill-detail">10+ Years</p></li>
+				<li class="skill"><h3 class="skill-name">Javascript</h3><p class="skill-detail">work in progress</p></li>
+				<li class="skill"><h3 class="skill-name">Express</h3><p class="skill-detail">work in progress</p></li>
+				<li class="skill"><h3 class="skill-name">React</h3><p class="skill-detail">work in progress</p></li>
+				<li class="skill"><h3 class="skill-name">Accessibility</h3><p class="skill-detail">6 Years</p></li>
+			</ul>
+		</section>
+
+		<section class="section-wrap" id="projects">
+			<div class="sec-header">
+			<div class="divider"><h2>Projects</h2></div>
+			<p class="subbrow">Some recent development work</p>
+			</div>
+
+			<div class="projects">
+				<div class="project-card"><a href="https://rpikus.github.io/pokedex-project/" target="_blank"><img src="/assets/pokedex-collage.png" alt="screen shot of Pokedex project"/></a><h3><a href="https://rpikus.github.io/pokedex-project/" target="_blank">LLM Pokédex</h3></a></h3><ul><li>HTML</li> <li>CSS</li><li>Javascript</li><li>The DOM</li><li>API</li></div>
+				<div class="project-card"><img src="/assets/fpo-600x400.svg" alt="for position only placeholder image"/><h3>Coming Soon: Mini Feed</h3><ul><li>HTML</li> <li>CSS</li><li>Javascript</li></ul></div>
+			</div>
+			<div class="projects">
+				<div class="project-card"><img src="/assets/fpo-600x400.svg" alt="for position only placeholder image"/><h3>Placeholder: Something Cool</h3><ul><li>HTML</li> <li>CSS</li><li>Javascript</li><li>The DOM</li><li>API</li></div>
+				<div class="project-card"><img src="/assets/fpo-600x400.svg" alt="for position only placeholder image"/><h3>Placeholder: Something Cool</h3><ul><li>HTML</li> <li>CSS</li><li>Javascript</li></ul></div>
+			</div>
+		</section>
+
+
+<section class="section-wrap" id="contact">
+    <div class="sec-header">
+			<div class="divider"><h2>Contact Me</h2></div>
+			<p class="subbrow">Let's connect</p>
+		</div>
+<div class="contact-wrap">
+    <form id="contactForm" class="contact-form">
+      <input type="hidden" name="access_key" value="db6091e2-2351-4b85-b6f5-8b550dbaa886">
+      <input type="text" name="name" placeholder="NAME" aria-label="Name" autocomplete="name" required>
+      <input type="email" name="email" placeholder="EMAIL" aria-label="Email" autocomplete="email" required>
+      <textarea name="message" placeholder="MESSAGE" aria-label="Message" required></textarea>
+      <button type="submit">Send message</button>
+      <p id="statusText"></p>
+    </form>
+</section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <strong>< rachel p ></strong>
+  <nav>
+    <a href="https://github.com/rpikus" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/rachelpikus/" target="_blank">LinkedIn</a>
+  </nav>
+</footer>
+
+
+
+
+<script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const nav = document.getElementById('mainNav'); // Your <nav> ID
+  const navCollapse = document.getElementById('navbarSupportedContent'); // Your .navbar-collapse ID
+  const navLinks = navCollapse.querySelectorAll('.nav-link:not(.dropdown-toggle)');
+
+  const scrollToTarget = (targetId) => {
+  if (!targetId || targetId === '#' || targetId === '#top') {
+    window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+    // Clears any old #hash from the URL cleanly
+    history.pushState(null, '', window.location.pathname + window.location.search);
+    return;
+    }
+
+    const targetEl = document.querySelector(targetId);
+    if (targetEl) {
+    const navHeight = nav ? nav.offsetHeight : 0;
+    const top = targetEl.getBoundingClientRect().top + window.scrollY - navHeight;
+    window.scrollTo({ top, behavior: 'smooth' });
+    // Appends #section to the URL without triggering a jump
+    history.pushState(null, '', targetId);
+  }
+  };
+
+  navLinks.forEach((link) => {
+    link.addEventListener('click', (e) => {
+      const targetId = link.getAttribute('href');
+
+      // Only handle in-page anchor links when the mobile menu is open
+      if (targetId && targetId.startsWith('#') && navCollapse.classList.contains('show')) {
+        e.preventDefault(); // Stop immediate scroll while menu is tall
+
+        // Wait until the menu finishes rolling up, then scroll
+        navCollapse.addEventListener('hidden.bs.collapse', () => {
+          scrollToTarget(targetId);
+        }, { once: true }); // { once: true } prevents duplicate listeners on future clicks
+
+        bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+      }
+    });
+  });
+});
+
+</script>
+
+<script>
+  const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+  const homeLink = document.querySelector('.navbar-nav .nav-link[href="#top"]');
+
+  const updateHomeActive = () => {
+    if (window.scrollY <= 10 && homeLink) {
+      navLinks.forEach(item => item.classList.remove('active'));
+      homeLink.classList.add('active');
+    }
+  };
+
+  updateHomeActive();
+  window.addEventListener('scroll', updateHomeActive, { passive: true });
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', function () {
+      navLinks.forEach(item => item.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+</script>
+
+
+<script>
+  document.getElementById('contactForm').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const status = document.getElementById('statusText');
+  status.textContent = 'Sending...';
+
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(Object.fromEntries(new FormData(ev.target)))
+    });
+    const data = await res.json();
+    
+    if (data.success) {
+      status.textContent = 'Sent! I will get back to you soon!';
+      ev.target.reset();
+    } else {
+      status.textContent = data.message || 'Error';
+    }
+  } catch (error) {
+    status.textContent = 'Network error. Please try again.';
+  }
+};
+</script>
+
+</body>
+</html>
