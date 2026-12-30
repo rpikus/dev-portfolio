@@ -133,7 +133,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   const nav = document.getElementById('mainNav'); 
   const navCollapse = document.getElementById('navbarSupportedContent'); 
-  const navLinks = navCollapse.querySelectorAll('.nav-link:not(.dropdown-toggle)');
+  const anchorLinks = document.querySelectorAll('a[href^="#"]');
   const scrollDuration = 1400; // milliseconds
   const originalScrollBehavior = document.documentElement.style.scrollBehavior;
   let activeScrollFrame = null;
@@ -189,14 +189,14 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   };
 
-  navLinks.forEach((link) => {
+  anchorLinks.forEach((link) => {
     link.addEventListener('click', (e) => {
       const targetId = link.getAttribute('href');
 
       if (targetId && targetId.startsWith('#')) {
         e.preventDefault();
 
-        if (navCollapse.classList.contains('show')) {
+        if (navCollapse.contains(link) && navCollapse.classList.contains('show')) {
           navCollapse.addEventListener('hidden.bs.collapse', () => {
             scrollToTarget(targetId);
           }, { once: true });
