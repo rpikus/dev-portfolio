@@ -261,12 +261,12 @@ main {
     display: flex;
     flex-direction: column;
     justify-content: center;
-	 container-type: inline-size;
+	container-type: inline-size;
 }
 
 .hello-wrap > h1 {
 	font-size: 16.5cqw !important;
-	  white-space: nowrap;
+	white-space: nowrap;
 }
 
 .welcome-btns {
@@ -295,7 +295,7 @@ main {
   	min-height: 100dvh; 
   	align-items: center;
   	justify-content: flex-start;
-	padding-top: 3.5rem;
+	padding-top: 2rem;
 }
 
 .sec-header {
@@ -340,7 +340,7 @@ main {
 
 .about-desc p {
 	max-width: 52rem;
-	text-wrap: balance;
+	text-wrap: pretty;
 	color: var(--text);
 	line-height: 1.5;
 	font-size: 1rem;
